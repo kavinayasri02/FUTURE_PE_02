@@ -1,0 +1,71 @@
+PROMPT 1: MASTER UGC AD SCRIPT GENERATOR
+
+Act as a real customer who recently purchased from She Sparkles Boutique in Chennai.
+
+Create a 30-second UGC-style Instagram ad.
+
+Product: Women’s Kurtis and Jewellery
+Target Audience: College girls and working women
+Tone: Friendly, honest, and relatable
+
+Follow this structure:
+1. Hook (first 3 seconds)
+2. Problem
+3. Personal Experience
+4. Result
+5. Call To Action
+
+Make it sound natural and not like a sales advertisement.
+
+
+--------------------------------------------------
+
+
+PROMPT 2: HOOK GENERATOR
+
+Generate 5 short attention-grabbing hooks for Instagram Reels promoting She Sparkles Boutique.
+
+Tone: Trendy and casual
+Audience: Young women
+Language: Simple English
+
+Each hook must be under 7 seconds.
+
+
+--------------------------------------------------
+
+
+PROMPT 3: INSTAGRAM REEL FORMATTER
+
+Rewrite the given UGC ad script for Instagram Reels.
+
+Instructions:
+- Add suitable emojis
+- Keep under 30 seconds
+- Make it visually engaging
+- Include location reference (Chennai / Coimbatore)
+
+
+--------------------------------------------------
+
+
+PROMPT 4: YOUTUBE SHORTS FORMATTER
+
+Convert the UGC ad script into a YouTube Shorts format.
+
+Instructions:
+- Professional tone
+- Clear branding
+- Strong ending CTA
+- Under 45 seconds
+
+
+--------------------------------------------------
+
+
+PROMPT 5: CAPTION & CTA GENERATOR
+
+Generate 3 engaging captions and call-to-action lines for She Sparkles Instagram ads.
+
+Tone: Friendly and trustworthy
+Include hashtags related to fashion and Chennai.
